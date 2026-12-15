@@ -1,0 +1,10 @@
+{
+  "id": 193022496,
+  "created_at": "2026-12-15T00:35:43.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["autotouch-ai.r-universe.dev"]
+}
